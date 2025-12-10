@@ -1,5 +1,5 @@
 {
-  "homepage": "https://dapss.github.io/visitnorthsumatra/",
+  "homepage": "https://gabrielipp.github.io/visit-north-sumatra/",
   "name": "northernsumatra",
   "version": "0.1.0",
   "private": true,
@@ -44,6 +44,6 @@
     ]
   },
   "devDependencies": {
-    "gh-pages": "^6.1.1"
+    "gh-pages": "^6.3.0"
   }
 }
